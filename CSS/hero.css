@@ -121,6 +121,14 @@ span {
     padding-top: 2.5rem;
 }
 
+.box-btn-paginacao {
+
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
 .btn-three {
     display: inline-block;
     padding: 1rem 3.125rem;
